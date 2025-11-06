@@ -88,9 +88,9 @@ cursor: pointer;
 transition: all 0.5s;
 }
 button:hover {
-    /* background-color: red;
+     background-color: red;
     transform: scale(1.1);
-    width: 100%; */
+    width: 100%; 
 }
 @media (min-width:768px) {
     .main-container {
